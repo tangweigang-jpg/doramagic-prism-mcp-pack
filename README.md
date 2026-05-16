@@ -15,7 +15,7 @@ Languages: English | [中文](./README.zh-CN.md)
 3. Verify with `06_EVALS/smoke_check.md`. If it fails, open `03_PITFALL_LOG.md`.
 
 Quick links:
-[Start](./AGENTS.md) · [Prompt](./01_PROMPT_PREVIEW.md) · [Evals](./06_EVALS/) · [Pitfalls](./03_PITFALL_LOG.md)
+[Start](./AGENTS.md) · [Prompt](./01_PROMPT_PREVIEW.md) · [Evals](./06_EVALS/) · [Pitfalls](./03_PITFALL_LOG.md) · [Manual](./05_HUMAN_MANUAL.md)
 
 ---
 
