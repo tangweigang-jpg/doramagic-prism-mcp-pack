@@ -10,7 +10,7 @@ Languages: English | [中文](./README.zh-CN.md)
 
 ## Copy / Run / Verify
 
-This is an independent AI context resource pack for dcostenco/prism-mcp.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
+This is an independent AI context resource pack for dcostenco/prism-mcp: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 1. Copy `AGENTS.md` (any agent) or `CLAUDE.md` (Claude Code-specific) into your host.
 2. Run the prompt in `01_PROMPT_PREVIEW.md` to experience the boundary logic before installing.
